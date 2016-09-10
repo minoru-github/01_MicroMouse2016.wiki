@@ -9,6 +9,7 @@ Welcome to the 01_MicroMouse2016 wiki!
  * [マイクロマウスのアルゴリズムについて③](http://www.rt-shop.jp/blog/archives/3839)
 * 環境情報
  * [今さら聞けない！GitHubの使い方【超初心者向け】](http://techacademy.jp/magazine/6235)
+ * [GitHubのGUI版(コマンドラインでやるより分かりやすいのでおすすめ)](http://d.hatena.ne.jp/yohei-a/20160530/1464569198)
 * Pythonおすすめ
  * [Jupyter Nootbookをwindowsで動かす](http://qiita.com/iwata-n@github/items/e1fdd5ae7e625c480bd7)
  * [Jupyterのショートカット](http://qiita.com/angelapy/items/998e99b2d0dc991c99f7)
